@@ -44,11 +44,49 @@
 <main class="page">
   <section class="about-hero log" aria-labelledby="log-title">
     <h1 class="big" id="log-title" data-wrong="Chnagelog.">Changelog.</h1>
-    <p class="lead">Everything we’ve changed, newest first. If it touches what Repeit sends anywhere, we say so in bold.</p>
+    <p class="lead">Everything we’ve changed, newest first. If it touches what Repeit™ sends anywhere, we say so in bold.</p>
+    <section class="release"><span class="mono">Beta · 29 November 2026 · version 0.4.2 (build 14)</span>
+      <ul>
+        <li>The selection button now shows when you drag backwards from the end of a message in Teams and other Chrome-based apps.</li>
+        <li>The card on an auto-fixed word no longer flickers in apps like Claude, so Undo is easy to click.</li>
+        <li><b>Usage counts now include how often auto-fix fixed a word or was undone, and when you switch auto-fix off. Counts only, never your text. Turn them off in Settings → Privacy.</b></li>
+      </ul>
+    </section>
+    <section class="release"><span class="mono">Beta · 28 November 2026 · version 0.4.1 (build 13)</span>
+      <ul>
+        <li>Auto-fix only touches words you typed. Pasted text and text a page fills in are left alone.</li>
+        <li>Auto-fix never acts while you have text selected, and never moves your selection.</li>
+        <li>Backspace straight after a fix puts your own word back, in Chrome-based apps too, without selecting anything.</li>
+        <li>The first fix after launch is no longer slow.</li>
+        <li>Buy and Renew in the app open repeit.com, so you can see the prices before you pay.</li>
+        <li>Quitting is quick even when our server doesn’t answer.</li>
+      </ul>
+    </section>
+    <section class="release"><span class="mono">Beta · 27 November 2026 · version 0.4.0 (build 10)</span>
+      <ul>
+        <li>New: Repeit fixes obvious typos as you type, in Chrome, Slack, Teams and other apps too. Never names or words you might have meant. Switch it off in Settings → Check as I type.</li>
+        <li>The card closes the moment you press Replace, even if Enter sends the message straight away.</li>
+        <li>Each button on the card shows its shortcut.</li>
+        <li>The selection card never hangs while the writing model is busy.</li>
+      </ul>
+    </section>
+    <section class="release"><span class="mono">Beta · 26 November 2026 · version 0.3.1 (build 9)</span>
+      <ul>
+        <li>Underlines hide while you scroll and come back under their words.</li>
+      </ul>
+    </section>
+    <section class="release"><span class="mono">Beta · 24–26 November 2026 · version 0.3.0 (builds 6–8)</span>
+      <ul>
+        <li>The selection button works in Mail and Teams.</li>
+        <li>Dragging to select now shows the selection button once you let go.</li>
+        <li>Settings… in the menu bar opens Settings.</li>
+        <li>The Allow access button stays usable in a narrow Meetings window.</li>
+      </ul>
+    </section>
     <section class="release"><span class="mono">Beta · 23 November 2026 · version 0.3.0 (build 5)</span>
       <ul>
         <li>Your 30-day trial starts by itself the first time Repeit can reach the internet. No button, no card.</li>
-        <li>After the trial, dictation, transcription, spelling underlines and autocorrect stay free. Proofread, rewrite, Fix all, Meetings and Today need a licence.</li>
+        <li>After the trial, dictation, transcription, spelling underlines and autocorrect stay free. Proofread, rewrite, Fix all and Meetings need a licence.</li>
         <li><b>Usage counts are now linked to your device’s ID (and your licence key once you buy). They never include your text. Turn them off in Settings → Privacy.</b></li>
         <li>⌘Q and the close button put Repeit away in the menu bar, where it keeps working. Quit is in the menu bar icon’s menu.</li>
         <li>Long selections scroll in the card instead of being cut off.</li>
@@ -96,7 +134,7 @@
   <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
 </footer>
 
-<script src="assets/consent.js"></script>
+<script src="assets/consent.js?v=3"></script>
 <script src="assets/play/about.js?v=2"></script>
 <script src="assets/play/menu.js"></script>
 </body>

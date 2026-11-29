@@ -22,10 +22,18 @@
 //
 // While the token or LICENCE_PRICE_ID is empty, buy.html shows "not on sale yet"
 // and opens nothing.
+// LIVE, CHECKOUT OFF (COO, 29 Nov 2026, founder's OK to publish): the live
+// Paddle account is still waiting for Paddle's approval, so the token is
+// empty and buy.html says "Not on sale yet"; the home page's Buy buttons fall
+// back to buy.html. Once Paddle approves: create a live client-side token
+// (live_...) and put it below. The price IDs are already the LIVE ones
+// (product "Repeit licence", pro_01m84dz4b244cqajepfm8rxx17). The sandbox
+// values used by tools/site-check/home-buy are in
+// tools/site-check/checkout-config.sandbox.js.
 window.REPEAT_CHECKOUT = {
-  PADDLE_ENV: 'sandbox',
-  PADDLE_CLIENT_TOKEN: 'test_b0f78e86b753ea36da2915d91f7',
-  LICENCE_PRICE_ID: 'pri_01m72hbtc123se0cc2bwcf4czj',
-  PAY_ONCE_PRICE_ID: 'pri_01m84dp8ge5a6x4m2exw5y1skv',
+  PADDLE_ENV: 'production',
+  PADDLE_CLIENT_TOKEN: '',
+  LICENCE_PRICE_ID: 'pri_01m84e6x8hkydgdywj6ppbwm6c',
+  PAY_ONCE_PRICE_ID: 'pri_01m84ed8xx2hrqxsd6kp08hx0s',
   LICENCE_SERVER_URL: 'https://licence.repeit.com/'
 };

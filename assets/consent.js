@@ -1,4 +1,4 @@
-// Cookie consent + Google Analytics for repeit.com (website only — the Repeat app never runs this).
+// Cookie consent + Google Analytics for repeit.com (website only — the Repeit app never runs this).
 // Google Analytics is loaded ONLY after the visitor clicks "Accept analytics". Until then nothing is
 // sent to Google Analytics and no analytics cookies are set (UK PECR / GDPR). The choice is kept in
 // localStorage; "Cookie settings" in the footer reopens the banner. Privacy notice: /privacy.html#cookies
@@ -54,7 +54,7 @@
     var b = document.createElement('div');
     b.className = 'rp-consent'; b.id = 'rp-consent'; b.setAttribute('role', 'dialog'); b.setAttribute('aria-label', 'Cookie choice');
     b.innerHTML = '<strong>Cookies? Only if you say so.</strong>' +
-      '<p>We’d like to use Google Analytics to count visits and see which pages help. No ads, no selling data, and nothing from the Repeat app. <a href="/privacy.html#cookies">Details</a></p>' +
+      '<p>We’d like to use Google Analytics to count visits and see which pages help. No ads, no selling data, and nothing from the Repeit app. <a href="/privacy.html#cookies">Details</a></p>' +
       '<div class="rp-row"><button type="button" class="rp-yes">Accept analytics</button><button type="button" class="rp-no">No thanks</button></div>';
     document.body.appendChild(b);
     b.querySelector('.rp-yes').addEventListener('click', function () { setChoice('granted'); b.remove(); loadGA(); });

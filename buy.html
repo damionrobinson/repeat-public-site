@@ -47,7 +47,7 @@
 
   <section class="buy-hero" aria-labelledby="buy-title">
     <h1 class="big" id="buy-title" data-wrong="One key. Three devcies.">One key. Three devices.</h1>
-    <p class="lead">Dictation, file transcription, spelling underlines and autocorrect are free for good. A Repeit™ licence adds Proofread and rewrite, Fix all, the AI grammar check, Notes rewrite, Meetings and Today. Try all of it free for 30 days first.</p>
+    <p class="lead">Dictation, file transcription, spelling underlines and autocorrect are free for good. A Repeit™ licence adds Proofread and rewrite, Fix all, the AI grammar check, Notes rewrite and Meetings. The Today page is free too. Try all of it free for 30 days first.</p>
 
     <div class="tiers">
       <section class="tier" aria-labelledby="t-free">
@@ -70,7 +70,7 @@
         <span class="per">€45 · $49 a year</span>
         <ul>
           <li>Proofread, rewrite, Fix all and the AI grammar check</li>
-          <li>Meetings, Notes rewrite and Today</li>
+          <li>Meetings and Notes rewrite</li>
         </ul>
         <span class="terms">3 devices · 14-day refund</span>
         <button class="btn" id="buy-yearly" type="button" disabled>Buy Yearly</button>
@@ -92,7 +92,7 @@
     </div>
 
     <p class="buy-status" id="status" role="status">Loading checkout…</p>
-    <p class="why-once"><b>Why pay once?</b> Repeit runs on your device, so there are no cloud bills to pass on. Pay once costs about half of one year of Grammarly Pro and Wispr Flow together, and it’s yours to keep.</p>
+    <p class="why-once"><b>Why pay once?</b> Repeit runs on your device, so there are no cloud bills to pass on. Pay once costs about half of one year of Grammarly Pro and Wispr Flow together (annual plans), and it’s yours to keep.</p>
     <p class="buy-fine">UK and EU prices include VAT. Checkout shows your local price and any tax before you pay. Payment is handled by Paddle, our reseller, who asks for your email to send the receipt and your key. No account. We keep your key and a one-way code for each device it’s on (3 devices per key).</p>
   </section>
 
@@ -100,11 +100,11 @@
     <div class="sec-bar mono"><b>FAQ</b> / Before you buy <span class="right">Short answers</span></div>
     <h2 class="big" id="faq-title" data-wrong="Good questoins.">Good questions.</h2>
     <div class="faq">
-      <details ><summary>What’s free, for good?</summary><p>Dictation, transcription, underlines and autocorrect. No trial clock on those.</p></details>
-      <details ><summary>What happens after a year on Yearly?</summary><p>Everything you already have keeps working. Renew to keep the writing help and new updates.</p></details>
+      <details ><summary>What’s free, for good?</summary><p>Dictation, transcription, underlines, autocorrect (including fixing obvious typos for you) and the Today page. No trial clock on those.</p></details>
+      <details ><summary>What happens after a year on Yearly?</summary><p>A Yearly licence doesn’t renew by itself. When it ends, the paid features switch off. Dictation, transcription, underlines and autocorrect keep working. Buy a new licence any time to switch the paid features back on.</p></details>
       <details ><summary>What does Pay once include?</summary><p>Keep Repeit with its writing help for good. You get every update and new feature for 5 years. After that, everything you have keeps working, and you can renew updates if you want the newest version.</p></details>
       <details ><summary>Can I reinstall or switch devices?</summary><p>Reinstalling on the same device never uses up a slot. One key covers 3 different devices.</p></details>
-      <details ><summary>Does my writing go to your servers?</summary><p>No. Words and voice are processed on your device. We only see counts like words dictated, and you can turn that off.</p></details>
+      <details ><summary>Does my writing go to your servers?</summary><p>No. Words and voice are processed on your device, unless you choose Claude or ChatGPT for a rewrite and ask for one. We only see counts like words dictated, and you can turn that off.</p></details>
     </div>
   </section>
 </main>
@@ -116,56 +116,31 @@
 </footer>
 
 
-<script src="assets/checkout-config.js"></script>
+<script src="assets/checkout-config.js?v=3"></script>
 <script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script src="assets/checkout.js?v=3"></script>
 <script>
-  // Each card opens its own Paddle checkout. Pay once stays "coming soon"
-  // until PAY_ONCE_PRICE_ID is set in assets/checkout-config.js. The old
-  // Lifetime price is no longer offered (founder, 23 Nov 2026).
+  // Each card opens its own Paddle checkout (assets/checkout.js). Pay once
+  // stays "coming soon" until PAY_ONCE_PRICE_ID is set in
+  // assets/checkout-config.js.
   (function () {
-    var cfg = window.REPEAT_CHECKOUT || {};
+    var co = window.RepeitCheckout;
     var yearly = document.getElementById('buy-yearly');
     var once = document.getElementById('buy-once');
     var status = document.getElementById('status');
-
-    if (!cfg.PAY_ONCE_PRICE_ID) {
-      once.textContent = 'Pay once: coming soon';
-    }
-    if (!cfg.PADDLE_CLIENT_TOKEN || !cfg.LICENCE_PRICE_ID || !window.Paddle) {
+    if (!co.canOpen('once')) once.textContent = 'Pay once: coming soon';
+    if (!co.canOpen('yearly')) {
       status.textContent = 'Not on sale yet. Join the beta on the home page and we’ll tell you when it is.';
       return;
     }
-
-    if (cfg.PADDLE_ENV === 'sandbox') Paddle.Environment.set('sandbox');
-    Paddle.Initialize({
-      token: cfg.PADDLE_CLIENT_TOKEN,
-      eventCallback: function (event) {
-        // The key itself comes from the licence server's webhook, never from
-        // this page. Here we only send the buyer somewhere that can show it.
-        if (event.name === 'checkout.completed' && event.data && event.data.transaction_id) {
-          if (window.repeitTrack) { var tot = event.data.totals || {}; window.repeitTrack('purchase', { transaction_id: event.data.transaction_id, currency: event.data.currency_code, value: tot.total }); }
-          Paddle.Checkout.close();
-          location.href = 'thanks.html?transaction_id=' + encodeURIComponent(event.data.transaction_id);
-        }
-        if (event.name === 'checkout.error') {
-          status.textContent = 'Checkout couldn’t open. Try again in a moment.';
-        }
-      }
-    });
-
-    var open = function (priceId) {
-      Paddle.Checkout.open({ items: [{ priceId: priceId, quantity: 1 }], settings: { variant: 'one-page' } });
-    };
+    co.onError(function () { status.textContent = 'Checkout couldn’t open. Try again in a moment.'; });
     yearly.disabled = false;
+    yearly.setAttribute('data-checkout', 'yearly');
+    if (co.canOpen('once')) { once.disabled = false; once.setAttribute('data-checkout', 'once'); }
     status.textContent = '';
-    yearly.addEventListener('click', function () { open(cfg.LICENCE_PRICE_ID); });
-    if (cfg.PAY_ONCE_PRICE_ID) {
-      once.disabled = false;
-      once.addEventListener('click', function () { open(cfg.PAY_ONCE_PRICE_ID); });
-    }
   })();
 </script>
-<script src="assets/consent.js"></script>
+<script src="assets/consent.js?v=3"></script>
 <script src="assets/play/about.js?v=2"></script>
 <script src="assets/play/menu.js"></script>
 </body>

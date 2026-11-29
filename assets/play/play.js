@@ -59,7 +59,7 @@
   var updateCounter = function () {
     counterText.textContent = fixedCount + ' of ' + hunts.length + ' typos fixed';
     counter.classList.remove('bump'); void counter.offsetWidth; counter.classList.add('bump');
-    if (fixedCount === hunts.length) setTimeout(function () { toast('All ' + hunts.length + ' fixed. You’d make a great proofreader. Repeat would like a word.', 5200); }, 500);
+    if (fixedCount === hunts.length) setTimeout(function () { toast('All ' + hunts.length + ' fixed. You’d make a great proofreader. Repeit would like a word.', 5200); }, 500);
   };
   hunts.forEach(function (el) {
     var go = function () {
@@ -259,7 +259,7 @@
     libary: 'library', lisence: 'licence', licence: 'licence', maintainance: 'maintenance', neccessary: 'necessary', necesary: 'necessary', noticable: 'noticeable', ocasion: 'occasion', persue: 'pursue',
     posession: 'possession', prefered: 'preferred', priviledge: 'privilege', publically: 'publicly', recomend: 'recommend', refered: 'referred', relevent: 'relevant', resturant: 'restaurant', rythm: 'rhythm',
     succesful: 'successful', suprise: 'surprise', thier: 'their', truely: 'truly', wich: 'which', wether: 'whether', writting: 'writing', speled: 'spelled', typso: 'typos', hte: 'the', adn: 'and', becuase: 'because',
-    beacuse: 'because', dont: 'don’t', cant: 'can’t', wont: 'won’t', im: 'I’m', ive: 'I’ve', youre: 'you’re', thats: 'that’s', recieving: 'receiving', exmaple: 'example', repeit: 'Repeat' };
+    beacuse: 'because', dont: 'don’t', cant: 'can’t', wont: 'won’t', im: 'I’m', ive: 'I’ve', youre: 'you’re', thats: 'that’s', recieving: 'receiving', exmaple: 'example' };
   delete FIX.licence;
   var ta = $('#try'), mirror = $('#mirror'), fixesEl = $('#fixes'), fixTitle = $('#fix-title'), fixcard = $('#fixcard');
   var matchCase = function (orig, fix) { return orig[0] && orig[0] === orig[0].toUpperCase() && orig[0] !== orig[0].toLowerCase() ? fix[0].toUpperCase() + fix.slice(1) : fix; };

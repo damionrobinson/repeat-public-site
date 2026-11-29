@@ -45,11 +45,11 @@
 
   <section class="about-hero" aria-labelledby="about-title">
     <h1 class="big" id="about-title" data-wrong="Abuot Repeit.">About Repeit.</h1>
-    <p class="lead">Why we built it, who it’s for, what it can’t do yet, and who’s behind it. The home page shows what Repeit does. This page is the honest bit.</p>
+    <p class="lead">Why we built it, who it’s for, what it can’t do yet, and who’s behind it. The home page shows what Repeit™ does. This page is the honest bit.</p>
     <div class="where" role="note" aria-label="Where we are">
       <span class="mono">Where we are</span>
-      <p><b>Just launched.</b> Repeit is a free beta, built carefully and in the open. The <a href="changelog.html">changelog</a> shows every change.</p>
-      <p><b>Apple signing is on its way.</b> Until it’s done, macOS asks you to click “Open Anyway” once. <a href="install.html">Here’s how →</a></p>
+      <p><b>In free beta.</b> Repeit is a free beta, built carefully and in the open. The <a href="changelog.html">changelog</a> shows every change.</p>
+      <p><b>Not notarised by Apple yet.</b> Until it is, macOS asks you to click “Open Anyway” once. <a href="install.html">Here’s how →</a></p>
       <p><b>Mac first.</b> Windows, iPhone and Android are coming. We’ll update this note as things change.</p>
     </div>
   </section>
@@ -59,7 +59,7 @@
     <div class="why">
       <h2 class="big" id="why-title" data-wrong="We biult it because we needed it.">We built it because we needed it.</h2>
       <figure class="quote" style="margin:0">
-        <p>By day, our founder is a design engineer in treasury software, where a wrong number or a leaked note is a real problem. Writing clearly with dyslexia meant paying for several subscriptions, and sending private notes to someone else’s servers.</p>
+        <p>Our founder is a design engineer in fintech, where a wrong number or a leaked note is a real problem. Writing clearly with dyslexia meant paying for several subscriptions, and sending private notes to someone else’s servers.</p>
         <p>So we built one tool that fixes your words without changing your meaning, runs entirely on your device, and costs a fraction of paying for the others.</p>
         <figcaption class="sig mono">— The Repeit team</figcaption>
       </figure>
@@ -79,7 +79,7 @@
         <ul><li>Spelling, including many phonetic misspellings</li><li>Punctuation and capitals</li><li>Common grammar slips</li><li>Edits that would change your meaning</li></ul>
       </div>
       <div class="list notyet"><span class="mono">Not yet</span>
-        <ul><li>Languages other than English</li><li>Every article (a/the) and word-choice error</li><li>Every real-word mix-up like their/there in context</li><li>Strong accents: accuracy can drop, and we’re testing</li></ul>
+        <ul><li>Spelling and grammar checking in languages other than English</li><li>Every article (a/the) and word-choice error</li><li>Every real-word mix-up like their/there in context</li><li>Strong accents: accuracy can drop, and we’re testing</li></ul>
       </div>
     </div>
   </section>
@@ -98,8 +98,8 @@
       </div>
       <div class="receipts">
         <div class="receipt"><span class="box-tick"><svg viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></span><div><strong>Turn off your Wi-Fi.</strong><span>Dictation, checking and rewriting keep working. That’s the whole point.</span></div></div>
-        <div class="receipt"><span class="box-tick"><svg viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></span><div><strong>Watch the network.</strong><span>With a network monitor (like Little Snitch), Repeit only talks to licence.repeit.com and, once, to Hugging Face for model downloads.</span></div></div>
-        <div class="receipt pending"><span class="box-tick" aria-hidden="true"></span><div><strong>Apple signing: in progress.</strong><span>Until it’s done, macOS asks you to click “Open Anyway” once. This line updates the day it’s signed.</span></div></div>
+        <div class="receipt"><span class="box-tick"><svg viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></span><div><strong>Watch the network.</strong><span>With a network monitor (like Little Snitch), Repeit only talks to licence.repeit.com and, once, to Hugging Face for model downloads. If you choose Claude or ChatGPT (or your own server) for a rewrite, it also talks to that provider, only when you ask.</span></div></div>
+        <div class="receipt pending"><span class="box-tick" aria-hidden="true"></span><div><strong>Apple notarisation: in progress.</strong><span>Until it’s done, macOS asks you to click “Open Anyway” once. This line updates the day Apple approves it.</span></div></div>
         <div class="receipt"><span class="box-tick"><svg viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></span><div><strong>A public changelog.</strong><span>Every change, dated, in plain English. Nothing quietly added. <a href="changelog.html">Read it →</a></span></div></div>
         <div class="receipt"><span class="box-tick"><svg viewBox="0 0 16 14"><path d="M1 7 L6 12 L15 1"/></svg></span><div><strong>A real company you can look up.</strong><span>Registered in the UK, with a real address and a support inbox that answers: <a href="mailto:support@repeit.com">support@repeit.com</a>.</span></div></div>
       </div>
@@ -110,11 +110,11 @@
     <div class="sec-bar mono"><b>04</b> / Under the hood <span class="right">No magic. Here’s what runs.</span></div>
     <h2 class="big" id="hood-title" data-wrong="Undre the hodo.">Under the hood.</h2>
     <div class="specs">
-      <div class="card"><span class="mono">Speech</span><h3>OpenAI Whisper</h3><p>Runs on your device. Choose Fast, Balanced or Best accuracy (tiny / base / small models).</p></div>
+      <div class="card"><span class="mono">Speech</span><h3>OpenAI Whisper</h3><p>Runs on your device. Choose Fast · English (base), More accurate · English (small) or Best · 99 languages (large-v3-turbo, quantised).</p></div>
       <div class="card"><span class="mono">Writing help</span><h3>Qwen3-4B</h3><p>A 4-billion-parameter model, running on your device. Optional: bring your own Claude or ChatGPT key.</p></div>
-      <div class="card"><span class="mono">Languages</span><h3>English, for now</h3><p>Dictation and checking are English today (US, UK and more spellings). More languages are on the way.</p></div>
-      <div class="card"><span class="mono">Works on</span><h3>macOS 13 or later</h3><p>Apple silicon and Intel Macs. Windows, iPhone and Android are coming.</p></div>
-      <div class="card"><span class="mono">Download</span><h3>About 0.5–2.5 GB</h3><p>One-time model download on first launch. After that, it works offline.</p></div>
+      <div class="card"><span class="mono">Languages</span><h3>English, for now</h3><p>Spelling and grammar checking is English today (US, UK and more spellings). Dictation is English by default; the Best speech model covers 99 languages.</p></div>
+      <div class="card"><span class="mono">Works on</span><h3>macOS 13 or later, Apple silicon</h3><p>M1 or later. Intel Macs aren’t supported yet. Windows, iPhone and Android are coming.</p></div>
+      <div class="card"><span class="mono">Download</span><h3>About 2.7 GB in all</h3><p>A 148 MB speech model first, then the 2.5 GB writing model in the background. One-time, on first launch. After that, it works offline.</p></div>
     </div>
   </section>
 
@@ -124,12 +124,12 @@
   </section>
 
   <section class="sec" aria-labelledby="new-title">
-    <div class="sec-bar mono"><b>05</b> / What’s new <span class="right">We ship every week</span></div>
+    <div class="sec-bar mono"><b>05</b> / What’s new <span class="right">We ship often</span></div>
     <h2 class="sr" id="new-title">What’s new</h2>
     <div class="news">
-      <div class="card"><span class="mono">12 Nov</span><h3>Esc cancels, and says so</h3><p>The pill now shows “Cancelled” instead of just vanishing.</p></div>
-      <div class="card"><span class="mono">12 Nov</span><h3>“Repeit is paused”</h3><p>The menu bar always tells you what Repeit is doing.</p></div>
-      <div class="card"><span class="mono">11 Nov</span><h3>Mic too quiet? We’ll tell you</h3><p>A clear warning (with its own icon) when your mic is barely picking you up.</p></div>
+      <div class="card"><span class="mono">29 Nov · 0.4.2</span><h3>The selection button works in Teams</h3><p>It now appears after you drag-select backwards, too.</p></div>
+      <div class="card"><span class="mono">28 Nov · 0.4.1</span><h3>Auto-fix in Chrome and Electron apps</h3><p>Obvious typos are fixed in place, and Backspace straight after a fix gives you your own word back.</p></div>
+      <div class="card"><span class="mono">28 Nov · 0.4.1</span><h3>Buy and Renew open the website</h3><p>The buttons in the app now take you to repeit.com to pay.</p></div>
     </div>
     <a class="more" href="changelog.html">See the full changelog →</a>
   </section>
@@ -141,7 +141,7 @@
   <nav><a href="/">Home</a><a href="about.html">About</a><a href="features.html">Features</a><a href="changelog.html">Changelog</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="refund.html">Refunds</a><a href="#" data-cookie-settings>Cookie settings</a><a href="mailto:support@repeit.com">support@repeit.com</a></nav>
 </footer>
 
-<script src="assets/consent.js"></script>
+<script src="assets/consent.js?v=3"></script>
 <script src="assets/play/about.js?v=2"></script>
 <script src="assets/play/menu.js"></script>
 </body>
