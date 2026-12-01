@@ -1,0 +1,52 @@
+# Repeit
+
+> Repeit is a voice and writing assistant for the Mac. You can talk instead of type in any app, check spelling and grammar as you type, autocorrect obvious typos, and proofread or rewrite text you select. Speech recognition, checking and rewriting run on your own device and work offline. It is made by Design Definition Limited, a small company in London.
+
+The name is spelled R-e-p-e-i-t on purpose: fixing typos is the job. People also search for "Repeat".
+
+Repeit is a free beta for Macs with Apple silicon (M1 or later) and macOS 13 or later. Intel Macs aren't supported yet. Windows, iPhone and Android versions are planned but not available. The beta isn't notarised by Apple yet, so macOS asks for an extra step the first time you open it.
+
+## Who it's for
+
+- People with dyslexia, and anyone who finds it easier to talk than type
+- People writing in English as a second language
+- People whose work depends on details, such as finance, law, health and engineering
+- People who don't want their writing or voice sent to someone else's servers
+
+## What it does
+
+- Free, always: dictation in any app, file transcription, spelling underlines, and the Today page
+- With a licence or the 30-day trial: autocorrect (called auto-fix in the app), proofread and rewrite, Fix all, the AI grammar check, Meetings, and Notes rewrite
+- Autocorrect fixes clear spelling slips as you type, never names or words you might have meant. Press Backspace straight after a fix to get your own word back. You can switch it off
+- The meaning guard: if an edit would drop a "not", change a number or remove a name, Repeit stops and says why
+- The trial starts by itself and doesn't need a card or an account. There's a yearly licence and a pay-once licence, each for up to 3 devices, with a 14-day refund
+
+## What it can't do yet
+
+- Spelling and grammar checking is in English only
+- It doesn't work in Google Docs, code editors, terminals or password fields
+- It doesn't catch every grammar mistake, and dictation accuracy can drop with strong accents
+
+## Privacy
+
+- What you write and say stays on your device
+- You can choose to connect Claude, ChatGPT or your own server for rewrites. Text goes there only when you ask
+- Repeit sends counts of how it's used, never your text, and you can turn that off. Sharing single words is off unless you switch it on
+- No account is needed
+
+## Pages
+
+- [Home](https://repeit.com/): what Repeit does, and the free beta
+- [Features](https://repeit.com/features.html): every feature, marked free or with a licence
+- [Prices](https://repeit.com/buy.html): current prices and what each licence includes
+- [About](https://repeit.com/about.html): why it was built, its limits, and the models it runs
+- [Install help](https://repeit.com/install.html): what you need and how to open the beta
+- [Changelog](https://repeit.com/changelog.html): every change, newest first
+
+## Optional
+
+- [Privacy notice](https://repeit.com/privacy.html)
+- [Terms](https://repeit.com/terms.html)
+- [Refunds](https://repeit.com/refund.html)
+
+Contact: support@repeit.com
