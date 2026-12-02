@@ -15,8 +15,8 @@ Repeit is built to run on every major platform: Mac, Windows, Linux, iPhone and 
 
 ## What it does
 
-- Free, always: dictation in any app, file transcription, spelling underlines, and the Today page
-- With a licence or the 30-day trial: autocorrect (called auto-fix in the app), proofread and rewrite, Fix all, the AI grammar check, Meetings, and Notes rewrite
+- Free, always: dictation in any app, spelling underlines, and the Today page
+- With a licence or the 30-day trial: autocorrect (called auto-fix in the app), proofread and rewrite, Fix all, the AI grammar check, and Notes rewrite
 - Autocorrect fixes clear spelling slips as you type, never names or words you might have meant. Press Backspace straight after a fix to get your own word back. You can switch it off
 - The meaning guard: if an edit would drop a "not", change a number or remove a name, Repeit stops and says why
 - The trial starts by itself and doesn't need a card or an account. There's a yearly licence and a pay-once licence, each for up to 3 devices, with a 14-day refund
